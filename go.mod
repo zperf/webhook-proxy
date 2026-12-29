@@ -2,10 +2,7 @@ module github.com/zperf/webhook-proxy
 
 go 1.26.0
 
-require (
-	github.com/go-resty/resty/v2 v2.17.2
-	github.com/gofiber/fiber/v3 v3.8.0
-)
+require github.com/gofiber/fiber/v3 v3.8.0
 
 require (
 	github.com/gofiber/schema v1.11.4 // indirect
